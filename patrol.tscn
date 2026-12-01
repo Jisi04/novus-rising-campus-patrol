@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://co1ekntws0qx2"]
+
+[ext_resource type="Script" uid="uid://brjkc8q4xuoom" path="res://overlay.gd" id="1"]
+[ext_resource type="Script" uid="uid://cliqprlkqt5dd" path="res://street.gd" id="2"]
+
+[node name="CampusPatrol" type="Control" unique_id=770540630]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Street" type="Node2D" parent="." unique_id=1716904619]
+position = Vector2(0, 96)
+scale = Vector2(3, 3)
+script = ExtResource("2")
+
+[node name="HUD" type="PanelContainer" parent="." unique_id=2010500131]
+layout_mode = 0
+anchor_right = 1.0
+offset_bottom = 32.0
+
+[node name="Bar" type="HBoxContainer" parent="HUD" unique_id=628621924]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Display" type="MenuButton" parent="HUD/Bar"]
+text = "Size"
+tooltip_text = "Window size and taskbar docking"
+
+[node name="School" type="Label" parent="HUD/Bar" unique_id=405539634]
+layout_mode = 2
+size_flags_horizontal = 3
+text_overrun_behavior = 3
+text = "SACRED GATE"
+
+[node name="Wave" type="Label" parent="HUD/Bar" unique_id=1196892746]
+layout_mode = 2
+size_flags_horizontal = 3
+text_overrun_behavior = 3
+text = "Wave 1"
+
+[node name="Expand" type="Button" parent="HUD/Bar" unique_id=237751573]
+layout_mode = 2
+text = "Expand"
+
+[node name="Save" type="Button" parent="HUD/Bar" unique_id=1111255281]
+layout_mode = 2
+text = "Save"
+
+[node name="Exit" type="Button" parent="HUD/Bar" unique_id=619301138]
+layout_mode = 2
+text = "Exit"
+
+[node name="Drawer" type="PanelContainer" parent="." unique_id=1530392884]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 160.0
+
+[node name="Details" type="VBoxContainer" parent="Drawer" unique_id=1503658218]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="Drawer/Details" unique_id=477458915]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Campus patrol"
+
+[node name="Status" type="Label" parent="Drawer/Details" unique_id=1863206846]
+layout_mode = 2
+
+[node name="Health" type="ProgressBar" parent="Drawer/Details" unique_id=667342218]
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+show_percentage = false
+
+[node name="Record" type="Label" parent="Drawer/Details" unique_id=2036562015]
+layout_mode = 2
+
+[node name="Feedback" type="Label" parent="Drawer/Details" unique_id=1689671901]
+layout_mode = 2
+text = "Patrol saves automatically every 30 seconds."
+
+[node name="Picks" type="HBoxContainer" parent="Drawer/Details" unique_id=1738005190]
+layout_mode = 2
+
+[node name="Class" type="OptionButton" parent="Drawer/Details/Picks" unique_id=358239318]
+layout_mode = 2
+tooltip_text = "Choose patrol class"
+
+[node name="Map" type="OptionButton" parent="Drawer/Details/Picks" unique_id=859004937]
+layout_mode = 2
+tooltip_text = "Travel to the first encounter of a map"

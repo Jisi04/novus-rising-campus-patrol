@@ -1,0 +1,539 @@
+[
+  [
+    {
+      "title": "Street Tough Wannabe",
+      "level": 2,
+      "key": "m1_00"
+    },
+    {
+      "title": "Street Tough",
+      "level": 8,
+      "key": "m1_01"
+    },
+    {
+      "title": "Street Tough Leader",
+      "level": 10,
+      "key": "m1_02"
+    },
+    {
+      "title": "Punk Girl Wannabe",
+      "level": 6,
+      "key": "m1_03"
+    },
+    {
+      "title": "Punk Girl",
+      "level": 11,
+      "key": "m1_04"
+    },
+    {
+      "title": "Punk Girl Leader",
+      "level": 13,
+      "key": "m1_05"
+    },
+    {
+      "title": "Street Junkie",
+      "level": 17,
+      "key": "m1_06"
+    },
+    {
+      "title": "Street Junkie Leader",
+      "level": 18,
+      "key": "m1_07"
+    },
+    {
+      "title": "Fencing Student",
+      "level": 17,
+      "key": "m1_08"
+    },
+    {
+      "title": "Goon",
+      "level": 14,
+      "key": "m1_09"
+    },
+    {
+      "title": "Thug",
+      "level": 19,
+      "key": "m1_10"
+    }
+  ],
+  [
+    {
+      "title": "Brute Punk",
+      "level": 22,
+      "key": "m2_00"
+    },
+    {
+      "title": "Elite Fencer",
+      "level": 22,
+      "key": "m2_01"
+    },
+    {
+      "title": "Master Fencer",
+      "level": 24,
+      "key": "m2_02"
+    },
+    {
+      "title": "Mugger Wannabe",
+      "level": 25,
+      "key": "m2_03"
+    },
+    {
+      "title": "Rocky Wannabe",
+      "level": 28,
+      "key": "m2_04"
+    },
+    {
+      "title": "Mauler",
+      "level": 31,
+      "key": "m2_05"
+    },
+    {
+      "title": "Punk",
+      "level": 31,
+      "key": "m2_06"
+    },
+    {
+      "title": "Brute Mauler",
+      "level": 32,
+      "key": "m2_07"
+    },
+    {
+      "title": "Rocky Junior",
+      "level": 33,
+      "key": "m2_08"
+    },
+    {
+      "title": "Rocky the Third",
+      "level": 35,
+      "key": "m2_09"
+    },
+    {
+      "title": "Mugger",
+      "level": 36,
+      "key": "m2_10"
+    },
+    {
+      "title": "Renegade",
+      "level": 36,
+      "key": "m2_11"
+    },
+    {
+      "title": "Outlaw",
+      "level": 38,
+      "key": "m2_12"
+    },
+    {
+      "title": "Onslaught",
+      "level": 39,
+      "key": "m2_13"
+    },
+    {
+      "title": "Shocker",
+      "level": 39,
+      "key": "m2_14"
+    },
+    {
+      "title": "Lame Quarterback",
+      "level": 39,
+      "key": "m2_15"
+    }
+  ],
+  [
+    {
+      "title": "Slim Jim",
+      "level": 42,
+      "key": "m3_00"
+    },
+    {
+      "title": "Gangsta",
+      "level": 44,
+      "key": "m3_01"
+    },
+    {
+      "title": "Drunk Drifter",
+      "level": 47,
+      "key": "m3_02"
+    },
+    {
+      "title": "Miner Bob",
+      "level": 48,
+      "key": "m3_03"
+    },
+    {
+      "title": "Mugger Boss",
+      "level": 50,
+      "key": "m3_04"
+    },
+    {
+      "title": "Welder",
+      "level": 50,
+      "key": "m3_05"
+    },
+    {
+      "title": "Fiery sous-Chef",
+      "level": 50,
+      "key": "m3_06"
+    },
+    {
+      "title": "Head Welder",
+      "level": 52,
+      "key": "m3_07"
+    },
+    {
+      "title": "Furious Chef",
+      "level": 52,
+      "key": "m3_08"
+    },
+    {
+      "title": "Rabies",
+      "level": 53,
+      "key": "m3_09"
+    },
+    {
+      "title": "Sanitizer",
+      "level": 53,
+      "key": "m3_10"
+    },
+    {
+      "title": "Cafeteria Lady",
+      "level": 53,
+      "key": "m3_11"
+    },
+    {
+      "title": "Construction Worker",
+      "level": 54,
+      "key": "m3_12"
+    },
+    {
+      "title": "Head Cafeteria Lady",
+      "level": 54,
+      "key": "m3_13"
+    },
+    {
+      "title": "Sloppy Joe",
+      "level": 55,
+      "key": "m3_14"
+    },
+    {
+      "title": "Smoky Jimbo",
+      "level": 56,
+      "key": "m3_15"
+    },
+    {
+      "title": "Chicken Little",
+      "level": 56,
+      "key": "m3_16"
+    },
+    {
+      "title": "Kujo",
+      "level": 56,
+      "key": "m3_17"
+    },
+    {
+      "title": "Rabies Infected",
+      "level": 56,
+      "key": "m3_18"
+    },
+    {
+      "title": "Out-of-Worker",
+      "level": 59,
+      "key": "m3_19"
+    },
+    {
+      "title": "Rogue Mugger",
+      "level": 59,
+      "key": "m3_20"
+    },
+    {
+      "title": "Kabuki Girl",
+      "level": 59,
+      "key": "m3_21"
+    },
+    {
+      "title": "Death Flame",
+      "level": 59,
+      "key": "m3_22"
+    }
+  ],
+  [
+    {
+      "title": "Head Construction Worker",
+      "level": 62,
+      "key": "m4_00"
+    },
+    {
+      "title": "Monster Truck Driver",
+      "level": 62,
+      "key": "m4_01"
+    },
+    {
+      "title": "Eddy Scissors",
+      "level": 62,
+      "key": "m4_02"
+    },
+    {
+      "title": "Rabies Mutated",
+      "level": 64,
+      "key": "m4_03"
+    },
+    {
+      "title": "Werewolf",
+      "level": 66,
+      "key": "m4_04"
+    },
+    {
+      "title": "Boozo",
+      "level": 68,
+      "key": "m4_05"
+    },
+    {
+      "title": "Shadow Crow",
+      "level": 68,
+      "key": "m4_06"
+    },
+    {
+      "title": "Sacred Gate Security Guard",
+      "level": 71,
+      "key": "m4_07"
+    },
+    {
+      "title": "Benched B-Ball Player",
+      "level": 73,
+      "key": "m4_08"
+    },
+    {
+      "title": "Boozo Phobia",
+      "level": 74,
+      "key": "m4_09"
+    },
+    {
+      "title": "Rabies on Fire",
+      "level": 76,
+      "key": "m4_10"
+    },
+    {
+      "title": "Creepy Girl",
+      "level": 76,
+      "key": "m4_11"
+    },
+    {
+      "title": "Walking Dead",
+      "level": 76,
+      "key": "m4_12"
+    },
+    {
+      "title": "Jason Look-a-like",
+      "level": 77,
+      "key": "m4_13"
+    },
+    {
+      "title": "Tomb Raider",
+      "level": 78,
+      "key": "m4_14"
+    },
+    {
+      "title": "Benched B-Ball Captain",
+      "level": 78,
+      "key": "m4_15"
+    },
+    {
+      "title": "Burning Wolf",
+      "level": 79,
+      "key": "m4_16"
+    },
+    {
+      "title": "Mummy",
+      "level": 80,
+      "key": "m4_17"
+    }
+  ],
+  [
+    {
+      "title": "Small Pox",
+      "level": 85,
+      "key": "m5_00"
+    },
+    {
+      "title": "Sk8ta Boi",
+      "level": 86,
+      "key": "m5_01"
+    },
+    {
+      "title": "Poison Ivy",
+      "level": 87,
+      "key": "m5_02"
+    },
+    {
+      "title": "Zombie Janitor",
+      "level": 88,
+      "key": "m5_03"
+    },
+    {
+      "title": "Black-eyed Punk Girl",
+      "level": 89,
+      "key": "m5_04"
+    },
+    {
+      "title": "Geeky Boy",
+      "level": 90,
+      "key": "m5_05"
+    },
+    {
+      "title": "Geeky Girl",
+      "level": 90,
+      "key": "m5_06"
+    },
+    {
+      "title": "Sk8ta Advanced",
+      "level": 91,
+      "key": "m5_07"
+    },
+    {
+      "title": "Mad Teacher",
+      "level": 92,
+      "key": "m5_08"
+    },
+    {
+      "title": "Demented Nurse",
+      "level": 93,
+      "key": "m5_09"
+    },
+    {
+      "title": "Rabies Vicious",
+      "level": 94,
+      "key": "m5_10"
+    },
+    {
+      "title": "Mummified Model",
+      "level": 95,
+      "key": "m5_11"
+    },
+    {
+      "title": "Lumber Jack",
+      "level": 96,
+      "key": "m5_12"
+    },
+    {
+      "title": "Vampire Boy",
+      "level": 97,
+      "key": "m5_13"
+    },
+    {
+      "title": "Vampire Girl",
+      "level": 97,
+      "key": "m5_14"
+    },
+    {
+      "title": "Wild Rat",
+      "level": 98,
+      "key": "m5_15"
+    },
+    {
+      "title": "Head Nurse",
+      "level": 99,
+      "key": "m5_16"
+    },
+    {
+      "title": "Blue Boozo",
+      "level": 100,
+      "key": "m5_17"
+    }
+  ],
+  [
+    {
+      "title": "Goosebumps Boy",
+      "level": 101,
+      "key": "m6_00"
+    },
+    {
+      "title": "Goosebumps Girl",
+      "level": 101,
+      "key": "m6_01"
+    },
+    {
+      "title": "Sergent Cyclops",
+      "level": 102,
+      "key": "m6_02"
+    },
+    {
+      "title": "Lady-on-Fire",
+      "level": 102,
+      "key": "m6_03"
+    },
+    {
+      "title": "Ali Wannabe",
+      "level": 103,
+      "key": "m6_04"
+    },
+    {
+      "title": "Moai en Bleu",
+      "level": 104,
+      "key": "m6_05"
+    },
+    {
+      "title": "Creepy Keeper",
+      "level": 106,
+      "key": "m6_06"
+    },
+    {
+      "title": "Golf Girl",
+      "level": 107,
+      "key": "m6_07"
+    },
+    {
+      "title": "Sporty Girl",
+      "level": 109,
+      "key": "m6_08"
+    },
+    {
+      "title": "Iron Man 28",
+      "level": 109,
+      "key": "m6_09"
+    },
+    {
+      "title": "Head-Through-Board",
+      "level": 111,
+      "key": "m6_10"
+    },
+    {
+      "title": "Rabies Flayed",
+      "level": 113,
+      "key": "m6_11"
+    },
+    {
+      "title": "Fiery Ali Wannabe",
+      "level": 113,
+      "key": "m6_12"
+    },
+    {
+      "title": "Sergent Neck-less",
+      "level": 113,
+      "key": "m6_13"
+    },
+    {
+      "title": "Poltergeist",
+      "level": 114,
+      "key": "m6_14"
+    },
+    {
+      "title": "Venus Trap",
+      "level": 115,
+      "key": "m6_15"
+    },
+    {
+      "title": "Fisherman",
+      "level": 116,
+      "key": "m6_16"
+    },
+    {
+      "title": "Storage Guard",
+      "level": 118,
+      "key": "m6_17"
+    },
+    {
+      "title": "Gas Technician",
+      "level": 120,
+      "key": "m6_18"
+    }
+  ]
+]

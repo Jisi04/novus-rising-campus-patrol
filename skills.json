@@ -1,0 +1,782 @@
+{
+ "Fighter": {
+  "Shared": [
+   [
+    "Meditate",
+    4,
+    0
+   ],
+   [
+    "Skill Mastery",
+    20,
+    1
+   ],
+   [
+    "Evasion",
+    67,
+    0
+   ],
+   [
+    "Speed Up",
+    117,
+    0
+   ]
+  ],
+  "DEX": [
+   [
+    "Heavy Punch",
+    7,
+    0
+   ],
+   [
+    "Armor Damage",
+    7,
+    1
+   ],
+   [
+    "Random Knock",
+    27,
+    0
+   ],
+   [
+    "Triple Fisted Strike",
+    47,
+    0
+   ],
+   [
+    "Combo Strike",
+    67,
+    0
+   ],
+   [
+    "Evasive Steps",
+    67,
+    1
+   ],
+   [
+    "Energy Blast",
+    77,
+    0
+   ],
+   [
+    "GroundBreak",
+    97,
+    0
+   ],
+   [
+    "Deadly Seven",
+    107,
+    0
+   ],
+   [
+    "Energy Punch",
+    117,
+    0
+   ],
+   [
+    "Street Fighting",
+    127,
+    0
+   ]
+  ],
+  "POW": [
+   [
+    "Side thrust kick",
+    7,
+    0
+   ],
+   [
+    "Reverse kick",
+    7,
+    1
+   ],
+   [
+    "Double Kick",
+    27,
+    0
+   ],
+   [
+    "Concentration",
+    47,
+    0
+   ],
+   [
+    "Multiple thrust Kick",
+    67,
+    0
+   ],
+   [
+    "Power Concentrate",
+    67,
+    1
+   ],
+   [
+    "Agility Boost",
+    77,
+    0
+   ],
+   [
+    "Flying Swallow",
+    97,
+    0
+   ],
+   [
+    "Tornado Kick",
+    107,
+    0
+   ],
+   [
+    "360 Roundhouse",
+    117,
+    0
+   ],
+   [
+    "Ankle Crush",
+    127,
+    0
+   ],
+   [
+    "Rising Jab",
+    127,
+    0
+   ]
+  ],
+  "INT": [
+   [
+    "Skull Bash",
+    7,
+    0
+   ],
+   [
+    "Muscle Flex",
+    17,
+    1
+   ],
+   [
+    "Elbow Crush",
+    27,
+    0
+   ],
+   [
+    "Double Palm Strike",
+    47,
+    0
+   ],
+   [
+    "Power Up",
+    47,
+    0
+   ],
+   [
+    "Team Power Up",
+    57,
+    0
+   ],
+   [
+    "Earthquake strike",
+    57,
+    0
+   ],
+   [
+    "Power Tackle",
+    67,
+    0
+   ],
+   [
+    "Force Pin",
+    87,
+    0
+   ],
+   [
+    "Ambush",
+    97,
+    0
+   ],
+   [
+    "MuKouKen",
+    107,
+    0
+   ],
+   [
+    "Lion Roar",
+    117,
+    0
+   ],
+   [
+    "Counter",
+    127,
+    0
+   ]
+  ]
+ },
+ "Swordsman": {
+  "Shared": [
+   [
+    "Meditate",
+    4,
+    0
+   ],
+   [
+    "Skill Mastery",
+    20,
+    1
+   ],
+   [
+    "Speed Up",
+    117,
+    0
+   ]
+  ],
+  "DEX": [
+   [
+    "Twisting Thrust",
+    7,
+    0
+   ],
+   [
+    "Continuing Thrust",
+    27,
+    0
+   ],
+   [
+    "Sword Mastery",
+    47,
+    1
+   ],
+   [
+    "Piercing Lightning",
+    67,
+    0
+   ],
+   [
+    "Energy Discharge",
+    87,
+    0
+   ],
+   [
+    "Sunken Wave",
+    97,
+    0
+   ],
+   [
+    "Booming Blaze",
+    107,
+    0
+   ],
+   [
+    "Thrust Boom",
+    117,
+    0
+   ],
+   [
+    "Invoking Gaia",
+    127,
+    0
+   ]
+  ],
+  "POW": [
+   [
+    "X Strike",
+    7,
+    0
+   ],
+   [
+    "Double Slash",
+    27,
+    1
+   ],
+   [
+    "Body and Sword",
+    47,
+    0
+   ],
+   [
+    "Blood Lust",
+    47,
+    0
+   ],
+   [
+    "Jump Strike",
+    67,
+    0
+   ],
+   [
+    "Act of Crisis",
+    87,
+    0
+   ],
+   [
+    "Blade Storm",
+    97,
+    0
+   ],
+   [
+    "Fury",
+    107,
+    0
+   ],
+   [
+    "Vacuum",
+    117,
+    0
+   ],
+   [
+    "Tornado Blast",
+    127,
+    0
+   ]
+  ],
+  "INT": [
+   [
+    "Divine Shield",
+    7,
+    0
+   ],
+   [
+    "Sword Sweep",
+    17,
+    0
+   ],
+   [
+    "Sword Sweep #2",
+    27,
+    0
+   ],
+   [
+    "Cyclone",
+    47,
+    0
+   ],
+   [
+    "Team Protect",
+    47,
+    0
+   ],
+   [
+    "Haikido",
+    57,
+    0
+   ],
+   [
+    "Kamikaze",
+    57,
+    0
+   ],
+   [
+    "Metal Wall",
+    67,
+    0
+   ],
+   [
+    "Call of the Blaze",
+    87,
+    0
+   ],
+   [
+    "Cresent",
+    97,
+    0
+   ]
+  ]
+ },
+ "Archer": {
+  "Shared": [
+   [
+    "Meditate",
+    4,
+    0
+   ],
+   [
+    "Concentration",
+    10,
+    1
+   ],
+   [
+    "Aim Mastery",
+    1,
+    1
+   ],
+   [
+    "Speed Up",
+    117,
+    0
+   ]
+  ],
+  "DEX": [
+   [
+    "Arrow Assault",
+    7,
+    0
+   ],
+   [
+    "Evasion UP",
+    27,
+    1
+   ],
+   [
+    "Storm of Revailing Light",
+    47,
+    0
+   ],
+   [
+    "Sniper Shot",
+    47,
+    0
+   ],
+   [
+    "Team Evasion",
+    67,
+    0
+   ],
+   [
+    "Arrow of Armaggedon",
+    87,
+    0
+   ],
+   [
+    "Triple Shot",
+    97,
+    0
+   ],
+   [
+    "Meteor",
+    107,
+    0
+   ],
+   [
+    "Hendering",
+    117,
+    0
+   ],
+   [
+    "Spirit Leap",
+    127,
+    0
+   ]
+  ],
+  "POW": [
+   [
+    "Force Shot",
+    7,
+    0
+   ],
+   [
+    "Bow Strike",
+    27,
+    0
+   ],
+   [
+    "Armor Piercing Shot",
+    47,
+    1
+   ],
+   [
+    "Bow Mastery",
+    47,
+    1
+   ],
+   [
+    "Amazon's Fury",
+    57,
+    0
+   ],
+   [
+    "Enhanced Force Shot",
+    77,
+    0
+   ],
+   [
+    "Hunter's Snare",
+    97,
+    0
+   ],
+   [
+    "Arrow Bombardment",
+    107,
+    0
+   ],
+   [
+    "Wrath of the White Tiger",
+    117,
+    0
+   ],
+   [
+    "Wrath of the Pheonix",
+    127,
+    0
+   ]
+  ],
+  "INT": [
+   [
+    "Shockwave",
+    1,
+    0
+   ],
+   [
+    "Blood Arrow",
+    17,
+    0
+   ],
+   [
+    "Energy Arrow",
+    27,
+    0
+   ],
+   [
+    "Eye of the Eagle",
+    37,
+    1
+   ],
+   [
+    "Vampiric Arrow",
+    47,
+    0
+   ],
+   [
+    "Burst Fire",
+    67,
+    0
+   ],
+   [
+    "Soul Arrow",
+    77,
+    0
+   ],
+   [
+    "Gaia's Blessing",
+    97,
+    0
+   ],
+   [
+    "Force Of Gaia",
+    107,
+    0
+   ],
+   [
+    "Force of Illusion",
+    117,
+    0
+   ],
+   [
+    "Ring of Soul",
+    127,
+    0
+   ]
+  ]
+ },
+ "Sorcerer": {
+  "Shared": [
+   [
+    "Energy Mastery",
+    1,
+    1
+   ]
+  ],
+  "DEX": [
+   [
+    "Rapid Pierce",
+    7,
+    0
+   ],
+   [
+    "Swing Strike",
+    17,
+    0
+   ],
+   [
+    "Spear Mastery",
+    27,
+    1
+   ],
+   [
+    "Enhanced Swing Strike",
+    37,
+    0
+   ],
+   [
+    "Horizon Swing Strike",
+    57,
+    0
+   ],
+   [
+    "Gift Of Life",
+    57,
+    1
+   ],
+   [
+    "Twirl Strike",
+    77,
+    0
+   ],
+   [
+    "Spectral Pierce",
+    87,
+    0
+   ],
+   [
+    "Spinning Wheel",
+    97,
+    0
+   ],
+   [
+    "Horizontal Downbeat",
+    107,
+    0
+   ],
+   [
+    "Wing Spread",
+    117,
+    0
+   ],
+   [
+    "Orange Circlet Pierce",
+    127,
+    0
+   ]
+  ],
+  "POW": [
+   [
+    "Fire Charm",
+    7,
+    0
+   ],
+   [
+    "Weakening Charm",
+    17,
+    0
+   ],
+   [
+    "Energy Regenerate",
+    37,
+    1
+   ],
+   [
+    "Fissure",
+    47,
+    0
+   ],
+   [
+    "Attack of the Frost",
+    57,
+    0
+   ],
+   [
+    "Amplified Effect",
+    57,
+    0
+   ],
+   [
+    "Blizzard Charm",
+    67,
+    0
+   ],
+   [
+    "Blight Charm",
+    77,
+    0
+   ],
+   [
+    "Petrify",
+    87,
+    0
+   ],
+   [
+    "Dark Souls",
+    97,
+    0
+   ],
+   [
+    "Vigor Charm",
+    107,
+    0
+   ],
+   [
+    "Infernal Punishment",
+    127,
+    0
+   ]
+  ],
+  "INT": [
+   [
+    "Life Absorb",
+    7,
+    0
+   ],
+   [
+    "Breath of life",
+    1,
+    0
+   ],
+   [
+    "HP Transfer",
+    17,
+    0
+   ],
+   [
+    "Galvanize",
+    27,
+    0
+   ],
+   [
+    "Fortify",
+    37,
+    0
+   ],
+   [
+    "Health for Energy",
+    37,
+    0
+   ],
+   [
+    "Purify",
+    47,
+    0
+   ],
+   [
+    "MAX Life Absorb",
+    47,
+    0
+   ],
+   [
+    "Haste",
+    67,
+    1
+   ],
+   [
+    "Heaven's Charm",
+    67,
+    0
+   ],
+   [
+    "Asteroid Belt",
+    77,
+    0
+   ],
+   [
+    "Eruption",
+    77,
+    0
+   ],
+   [
+    "Massive Haste",
+    87,
+    0
+   ],
+   [
+    "Berserk Aura",
+    107,
+    0
+   ],
+   [
+    "Resurrection",
+    117,
+    0
+   ],
+   [
+    "Spirit Calling",
+    127,
+    0
+   ]
+  ]
+ }
+}
